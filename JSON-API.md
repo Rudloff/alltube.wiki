@@ -18,3 +18,5 @@ If the request succeeds, it will return a JSON object with many useful propertie
 * _formats_ (object): a list of available formats
 * _format_id_ (string): the ID of the default format
 * _\_filename_ (string): suggested filename for the video
+
+For the full list of JSON properties, have a look at [http://rg3.github.io/youtube-dl/](youtube-dl)'s documentation.
