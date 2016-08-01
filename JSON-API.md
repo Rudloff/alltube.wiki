@@ -1,8 +1,6 @@
-A JSON API is available at `http://alltubedownload.net/json.php`.
+A JSON API is available at `https://alltubedownload.net/json`.
 
-The only required GET parameter is `url` which can be either:
-* The URL of a page containing a video
-* A keyword to search on Youtube
+The only required GET parameter is `url` which must be the URL of a page containing a video.
 
 ###Response
 If the request fails, it will return a JSON object with two properties:
